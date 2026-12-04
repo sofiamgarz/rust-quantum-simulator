@@ -1,0 +1,4 @@
+macOS-27.2.1-arm64-arm-64bit-Mach-O
+arm, 8 cores
+qiskit 2.6.3, qiskit-aer 0.18.4
+rustc 1.100.1 (20ddd0171 2026-11-25)
